@@ -1,0 +1,8 @@
+{{define "navbar"}}
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark"><div class="container">
+<a class="navbar-brand" href="/">School App</a><div class="navbar-nav me-auto">
+<a class="nav-link" href="/">Students</a><a class="nav-link" href="/create">Add Student</a>
+<a class="nav-link" href="/api-demo">API Demo</a>{{if .IsAdmin}}<a class="nav-link" href="/users">Users</a>{{end}}
+</div><span class="navbar-text text-white me-3">{{.Username}} ({{.Role}})</span>
+<form method="POST" action="/logout"><input type="hidden" name="csrf" value="{{.CSRF}}"><button class="btn btn-outline-light btn-sm">Logout</button></form>
+</div></nav>{{end}}

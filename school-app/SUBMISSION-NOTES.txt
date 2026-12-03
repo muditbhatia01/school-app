@@ -1,0 +1,13 @@
+Submission package: school-app-submission.zip
+
+Before uploading to GitHub:
+1. Extract the ZIP.
+2. Start MySQL in XAMPP and run schema.sql in phpMyAdmin.
+3. From the extracted project folder run: go mod tidy
+4. Run: go run ./cmd/seedadmin
+5. Run: go run .
+6. Test http://localhost:8080 with admin / admin123.
+7. Create a PUBLIC GitHub repository and push the project folder.
+
+Important: The source has been packaged, but it has not been run against your local
+MySQL setup. Dependencies must be downloaded with `go mod tidy` on your computer.

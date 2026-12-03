@@ -1,0 +1,6 @@
+cookies.txt
+staff.txt
+big.json
+*.exe
+*.test
+.env
